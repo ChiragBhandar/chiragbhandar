@@ -6,7 +6,7 @@
 
 B.Tech IT student at Delhi Technological University · Class of 2028
 
-[Portfolio](https://chiragbhandar.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/chirag-bhandar/) &nbsp;·&nbsp; [GitHub](https://github.com/ChiragBhandar) &nbsp;·&nbsp; [WhatsApp](https://wa.me/919625520257)
+[Portfolio](https://chiragbhandar-portfolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/chirag-bhandar/) &nbsp;·&nbsp; [GitHub](https://github.com/ChiragBhandar) &nbsp;·&nbsp; [WhatsApp](https://wa.me/919625520257)
 
 </div>
 
@@ -48,7 +48,7 @@ A survey and analytics platform for holistic well-being data, with a Python mach
 `Next.js` `Supabase` `PostgreSQL` `Python` `scikit-learn` · [Source](https://github.com/ChiragBhandar/CESH)
 
 ### More projects
-- [Developer portfolio](https://chiragbhandar.vercel.app) — responsive personal site with motion, accessibility, and performance in mind.
+- [Developer portfolio](https://chiragbhandar-portfolio.vercel.app) — responsive personal site with motion, accessibility, and performance in mind.
 - [Agency landing page](https://agency-landing-page-chirag.vercel.app) — conversion-focused responsive site with polished interactions.
 - **AI Resume Analyzer & Maker** — resume feedback, ATS-friendly templates, and PDF export.
 
@@ -81,6 +81,6 @@ Currently building and hardening FieldFlow, while sharpening my DSA and core com
 
 ### Have a product or problem in mind?
 
-[Let's connect on LinkedIn](https://www.linkedin.com/in/chirag-bhandar/) &nbsp;·&nbsp; [View my portfolio](https://chiragbhandar.vercel.app)
+[Let's connect on LinkedIn](https://www.linkedin.com/in/chirag-bhandar/) &nbsp;·&nbsp; [View my portfolio](https://chiragbhandar-portfolio.vercel.app)
 
 </div>
